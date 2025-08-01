@@ -1,4 +1,4 @@
-# Common Wordlists for TryHackMe
+# Wordlists Communes pour TryHackMe
 
 ## Liens de téléchargement
 
@@ -26,22 +26,22 @@ wget https://github.com/danielmiessler/SecLists/archive/master.zip
 ## Wordlists essentielles
 
 ### Directory Busting
-- `common.txt` - Directories communes
-- `big.txt` - Large wordlist
+- `common.txt` - Répertoires communs
+- `big.txt` - Grande wordlist
 - `directory-list-2.3-medium.txt` - Dirbuster medium
 - `raft-large-directories.txt` - Raft large
 
-### Subdomain Enumeration
+### Énumération de Sous-domaines
 - `subdomains-top1million-5000.txt`
 - `fierce-hostlist.txt`
 - `dns-Jhaddix.txt`
 
-### Passwords
-- `rockyou.txt` - Most common passwords
+### Mots de passe
+- `rockyou.txt` - Mots de passe les plus communs
 - `10-million-password-list-top-1000000.txt`
 - `darkweb2017-top1000.txt`
 
-### Usernames
+### Noms d'utilisateurs
 - `top-usernames-shortlist.txt`
 - `names.txt`
 - `xato-net-10-million-usernames.txt`
@@ -59,13 +59,13 @@ wget https://github.com/brannondorsey/naive-hashcat/releases/download/data/rocky
 
 ### SecLists communes
 ```bash
-# Directory enumeration
+# Énumération de répertoires
 wget https://raw.githubusercontent.com/danielmiessler/SecLists/master/Discovery/Web-Content/common.txt
 
-# Big directory list
+# Grande liste de répertoires
 wget https://raw.githubusercontent.com/danielmiessler/SecLists/master/Discovery/Web-Content/big.txt
 
-# Subdomain enumeration
+# Énumération de sous-domaines
 wget https://raw.githubusercontent.com/danielmiessler/SecLists/master/Discovery/DNS/subdomains-top1million-5000.txt
 ```
 
@@ -93,4 +93,4 @@ wordlists/
 - Toujours vérifier les licences des wordlists
 - RockYou.txt fait ~14GB décompressé
 - Privilégier les wordlists spécialisées pour de meilleurs résultats
-- Adapter la taille de la wordlist au contexte (CTF vs pentest)
+- Adapter la taille de la wordlist au contexte (CTF vs test d'intrusion)
